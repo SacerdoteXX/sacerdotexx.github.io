@@ -51,7 +51,7 @@ function cgp(orden) {
   } catch (e) { console.log("cgp: error", e); if (Math.round(orden) === 7) return 3; }
   return 0;
 }
-../../../../../../compilados/web/Agentes-demo-github.zip
+../../../../../../compilados/web/Agentes-web.zip
 [LLVM-OPERAGX]
 EMSDKDir="c:/source/emsdk/emsdk.bat"
 [OperaGX]
