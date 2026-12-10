@@ -1,0 +1,59 @@
+// cg_puente.js · Puente entre los juegos de SacerdoteX (Enjambre.exe, Agentes) y el sistema de CrazyGames (07-12-2026).
+// El juego solo conoce una funcion: cgp(orden). Las ordenes son numeros para no depender de como
+// pasa textos el motor a JavaScript. Si no hay portal (itch.io, o la pagina no cargo su sistema)
+// todo devuelve 0 y el juego se comporta como siempre.
+//   0 iniciar · 1 ¿hay portal? · 2 se esta jugando · 3 parado · 4 celebracion
+//   5 anuncio entre turnos · 6 anuncio con recompensa · 7 estado del anuncio (0 nada, 1 en marcha, 2 visto, 3 fallo)
+//   8 ¿el portal manda silencio? · 9 ¿el portal dice que el idioma es español?
+var CG_ANUNCIOS = false;      // (09-12) envío «Basic Launch»: no se permiten anuncios ni botones de recompensa. Poner true al pasar a «Full».
+var __cgp = { iniciando: false, activo: false, anuncio: 0, llamadas: 0 };
+function cgp(orden) {
+  __cgp.llamadas++;                                  // cuántas veces ha preguntado el juego (para comprobarlo desde la consola)
+  try {
+    var S = window.CrazyGames && window.CrazyGames.SDK;
+    if (!S) return 0;
+    orden = Math.round(orden);
+    if (orden === 0) {
+      if (__cgp.iniciando) return 0;
+      __cgp.iniciando = true;
+      S.init().then(function () {
+        var e = S.environment;                       // 'crazygames', 'local' (pruebas) o 'disabled' (otra web)
+        __cgp.activo = (e === "crazygames" || e === "local");
+      }).catch(function (err) { console.log("cgp: sin portal", err); });
+      return 0;
+    }
+    // (08-12) si al arrancar el sistema del portal aún no estaba listo, se vuelve a intentar cuando el juego pregunta
+    if (orden === 1) { if (!__cgp.iniciando) cgp(0); return __cgp.activo ? 1 : 0; }
+    if (orden === 10) return (__cgp.activo && CG_ANUNCIOS) ? 1 : 0;      // ¿se pueden pedir anuncios?
+    if (!__cgp.activo) return (orden === 7) ? 3 : 0;
+    switch (orden) {
+      case 2: S.game.gameplayStart(); return 0;
+      case 3: S.game.gameplayStop(); return 0;
+      case 4: S.game.happytime(); return 0;
+      case 5:
+      case 6:
+        __cgp.anuncio = 1;
+        S.ad.requestAd(orden === 5 ? "midgame" : "rewarded", {
+          adStarted: function () { __cgp.anuncio = 1; },
+          adFinished: function () { __cgp.anuncio = 2; },
+          adError: function (err) { console.log("cgp: anuncio no disponible", err); __cgp.anuncio = 3; }
+        });
+        return 0;
+      case 7:
+        var r = __cgp.anuncio;
+        if (r >= 2) __cgp.anuncio = 0;               // el resultado se entrega una sola vez
+        return r;
+      case 8: return (S.game.settings && S.game.settings.muteAudio) ? 1 : 0;
+      case 9:
+        var l = (S.user && S.user.systemInfo && S.user.systemInfo.locale) || navigator.language || "";
+        return (String(l).toLowerCase().indexOf("es") === 0) ? 1 : 0;
+    }
+  } catch (e) { console.log("cgp: error", e); if (Math.round(orden) === 7) return 3; }
+  return 0;
+}
+../../../../../../compilados/web/Agentes-demo-github.zip
+[LLVM-OPERAGX]
+EMSDKDir="c:/source/emsdk/emsdk.bat"
+[OperaGX]
+ProjectGuid=""
+[cg_puente]
