@@ -1,0 +1,33 @@
+:root { --fondo: #070a10; --panel: #0e141d; --borde: #1d2a3a; --texto: #dfe6ee; --suave: #8d9aab; --ambar: #ffbe28; --verde: #00e682; --cian: #3cdcff; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; background: repeating-linear-gradient(to bottom, rgba(255,255,255,0.025) 0 1px, transparent 1px 4px); z-index: 5; }
+a { color: var(--ambar); }
+a:focus-visible, .boton:focus-visible { outline: 2px solid var(--cian); outline-offset: 3px; }
+.ancho { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+header.barra { border-bottom: 1px solid var(--borde); background: rgba(7,10,16,0.92); position: sticky; top: 0; z-index: 10; }
+header.barra .ancho { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; flex-wrap: wrap; }
+.marca { font-family: "Press Start 2P", ui-monospace, monospace; font-size: 15px; color: var(--ambar); text-decoration: none; letter-spacing: 1px; }
+nav a { color: var(--suave); text-decoration: none; margin-left: 18px; font-size: 14px; }
+nav a:hover { color: var(--texto); }
+.heroe { padding: 40px 0 24px; }
+.heroe img { width: 100%; height: auto; display: block; border: 1px solid var(--borde); border-radius: 6px; }
+h1 { font-family: "Press Start 2P", ui-monospace, monospace; font-size: clamp(20px, 4.2vw, 34px); color: var(--ambar); line-height: 1.35; margin: 28px 0 8px; }
+h2 { font-family: "Press Start 2P", ui-monospace, monospace; font-size: 15px; color: var(--verde); margin: 44px 0 14px; letter-spacing: 1px; }
+.lema { font-size: 19px; color: var(--texto); max-width: 60ch; margin: 0 0 6px; }
+.nota { color: var(--suave); font-size: 14px; }
+.botones { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 6px; }
+.boton { display: inline-block; padding: 12px 20px; border-radius: 4px; text-decoration: none; font-weight: 700; border: 2px solid var(--ambar); background: var(--ambar); color: #14100a; }
+.boton.hueco { background: transparent; color: var(--cian); border-color: var(--cian); }
+.boton.apagado { background: transparent; color: var(--suave); border-color: var(--borde); cursor: default; }
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; }
+.rejilla img { width: 100%; height: auto; display: block; border: 1px solid var(--borde); border-radius: 4px; }
+.puntos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; padding: 0; margin: 0; list-style: none; }
+.puntos li { background: var(--panel); border: 1px solid var(--borde); border-radius: 6px; padding: 16px; }
+.puntos b { color: var(--ambar); display: block; margin-bottom: 4px; }
+.caja { background: var(--panel); border: 1px solid var(--borde); border-radius: 6px; padding: 18px 20px; }
+footer { border-top: 1px solid var(--borde); margin-top: 56px; padding: 22px 0 40px; color: var(--suave); font-size: 14px; }
+footer a { color: var(--suave); }
+.legal h1 { font-size: 20px; } .legal h2 { margin-top: 32px; } .legal hr { border: 0; border-top: 1px solid var(--borde); margin: 44px 0; } .legal { max-width: 780px; }
+@media (max-width: 520px) { nav a { margin-left: 12px; } .lema { font-size: 17px; } }
