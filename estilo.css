@@ -31,3 +31,14 @@ footer { border-top: 1px solid var(--borde); margin-top: 56px; padding: 22px 0 4
 footer a { color: var(--suave); }
 .legal h1 { font-size: 20px; } .legal h2 { margin-top: 32px; } .legal hr { border: 0; border-top: 1px solid var(--borde); margin: 44px 0; } .legal { max-width: 780px; }
 @media (max-width: 520px) { nav a { margin-left: 12px; } .lema { font-size: 17px; } }
+.juegos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; }
+.juego { background: var(--panel); border: 1px solid var(--borde); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+.juego img { width: 100%; height: auto; display: block; aspect-ratio: 63 / 50; object-fit: cover; }
+.juego .cuerpo { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.juego h3 { margin: 0; font-size: 18px; color: var(--ambar); }
+.juego p { margin: 0; color: var(--texto); font-size: 15px; }
+.juego .enlaces { margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 14px; font-weight: 700; }
+.etiqueta { display: inline-block; font-size: 12px; color: var(--verde); border: 1px solid var(--verde); border-radius: 3px; padding: 1px 7px; align-self: flex-start; }
+.destacado { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; align-items: center; margin: 36px 0 8px; }
+.destacado img { width: 100%; height: auto; border: 1px solid var(--borde); border-radius: 6px; display: block; }
+@media (max-width: 760px) { .destacado { grid-template-columns: 1fr; } }
