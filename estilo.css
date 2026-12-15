@@ -71,3 +71,5 @@ h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.15; margin: 8px 0 12px; t
 .autor p { font-family: "Audiowide", "Oxanium", sans-serif; font-size: clamp(20px, 3vw, 30px); margin: 0; }
 .autor b { color: var(--ambar); text-shadow: 0 0 14px rgba(255,190,40,0.45); }
 .marca img { display: block; height: 30px; width: auto; }
+.divisor { height: 70px; background: url(img/divisor.jpg) center/cover; opacity: .6; border-top: 1px solid var(--borde); border-bottom: 1px solid var(--borde); }
+body { background-image: linear-gradient(rgba(7,10,16,.93), rgba(7,10,16,.93)), url(img/fondo.jpg); background-size: auto, 512px; }
