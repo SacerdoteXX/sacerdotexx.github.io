@@ -1,13 +1,21 @@
-/* Anuncios de la web de SacerdoteX (AdSense) con consentimiento previo.
-   Hasta que el visitante acepta, NO se carga nada de Google ni se guarda ninguna cookie de publicidad.
-   La demo jugable (agentes/play/) no carga este archivo: no lleva anuncios. */
+/* Anuncios (AdSense) y estadísticas (Google Analytics 4) de la web de SacerdoteX, con consentimiento previo.
+   Hasta que el visitante acepta, NO se carga nada de Google ni se guarda ninguna cookie.
+   La demo jugable (agentes/play/) define window.SX_SOLO_ESTADISTICAS = true: mide visitas, pero NO carga anuncios. */
 (function () {
-  var PUB = "ca-pub-6968306273270820", CLAVE = "sx_anuncios";
+  var PUB = "ca-pub-6968306273270820", GA = "G-8MBMC98L8R", CLAVE = "sx_anuncios", SOLO_GA = !!window.SX_SOLO_ESTADISTICAS;
   var es = (document.documentElement.lang || "en").indexOf("es") === 0;
-  var T = es ? { t: "Esta web puede mostrar anuncios de Google. ¿Aceptas que usen cookies para personalizarlos y medirlos?", si: "Aceptar", no: "Rechazar", cfg: "Opciones de anuncios" }
-             : { t: "This site may show Google ads. Do you accept cookies to personalise and measure them?", si: "Accept", no: "Decline", cfg: "Ad choices" };
+  var T = es ? { t: "Usamos cookies de Google para medir las visitas (Analytics)" + (SOLO_GA ? "" : " y para mostrar anuncios") + ". ¿Las aceptas?", si: "Aceptar", no: "Rechazar", cfg: "Opciones de anuncios" }
+             : { t: "We use Google cookies to measure visits (Analytics)" + (SOLO_GA ? "" : " and to show ads") + ". Do you accept them?", si: "Accept", no: "Decline", cfg: "Ad choices" };
+  function analitica() {
+    if (document.getElementById("sx-ga")) return;
+    window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+    gtag("consent", "default", { ad_storage: "granted", analytics_storage: "granted", ad_user_data: "granted", ad_personalization: "granted" });
+    gtag("js", new Date()); gtag("config", GA, { anonymize_ip: true });
+    var g = document.createElement("script"); g.id = "sx-ga"; g.async = true; g.src = "https://www.googletagmanager.com/gtag/js?id=" + GA; document.head.appendChild(g);
+  }
   function cargar() {
-    if (document.getElementById("sx-adsense")) return;
+    analitica();
+    if (SOLO_GA || document.getElementById("sx-adsense")) return;
     var s = document.createElement("script"); s.id = "sx-adsense"; s.async = true; s.crossOrigin = "anonymous";
     s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + PUB; document.head.appendChild(s);
   }
