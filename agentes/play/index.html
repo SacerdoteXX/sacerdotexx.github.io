@@ -588,6 +588,8 @@
 
 
 
+    <script>/* Sin anuncios dentro del lienzo: la plantilla llama a adBreak/adConfig; se dejan como no-op (los anuncios van fuera, en /agentes/jugar/). */
+      window.adBreak = window.adConfig = function (o) { if (o && o.adBreakDone) { try { o.adBreakDone({ breakStatus: 'notReady' }); } catch (e) {} } };</script>
     <script id="tick-worker" type="javascript/worker">
       let running = false;
       let stop_called = false;
