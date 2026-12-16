@@ -18,6 +18,19 @@
     if (SOLO_GA || document.getElementById("sx-adsense")) return;
     var s = document.createElement("script"); s.id = "sx-adsense"; s.async = true; s.crossOrigin = "anonymous";
     s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + PUB; document.head.appendChild(s);
+    huecos();
+  }
+  /* Huecos manuales: <div class="sx-ad" data-slot="1234567890"></div>. Sin data-slot (aún no creado en AdSense) no se pinta nada.
+     Solo tras consentimiento y nunca en la demo jugable. Los Auto anuncios de la consola funcionan a la vez. */
+  function huecos() {
+    var l = document.querySelectorAll(".sx-ad[data-slot]");
+    for (var i = 0; i < l.length; i++) {
+      var d = l[i]; if (d.dataset.listo || !d.dataset.slot) continue; d.dataset.listo = "1";
+      d.style.cssText = "margin:24px auto;max-width:970px;min-height:90px;text-align:center";
+      d.innerHTML = "<small style='display:block;color:#7d8aa0;font:11px system-ui,sans-serif;letter-spacing:.08em'>" + (es ? "PUBLICIDAD" : "ADVERTISEMENT") + "</small>" +
+        "<ins class='adsbygoogle' style='display:block' data-ad-client='" + PUB + "' data-ad-slot='" + d.dataset.slot + "' data-ad-format='auto' data-full-width-responsive='true'></ins>";
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+    }
   }
   function guardar(v) { try { localStorage.setItem(CLAVE, v); } catch (e) {} }
   function leer() { try { return localStorage.getItem(CLAVE); } catch (e) { return null; } }
