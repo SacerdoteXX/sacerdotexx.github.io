@@ -25,6 +25,10 @@ html[data-lang="en"] [data-l="es"], html[data-lang="es"] [data-l="en"] { display
 .capturas img { width: 100%; height: auto; display: block; border: 1px solid var(--borde); border-radius: 6px; }
 .versiones { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
 .versiones .caja h3 { margin-top: 0; }
+.trailer { max-width: 860px; margin: 22px auto 6px; }
+.trailer .video { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--borde); border-radius: 6px; overflow: hidden; background: #000; }
+.trailer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.trailer .aviso { margin: 10px 0 0; text-align: center; color: var(--cian); }
 </style>
 </head>
 <body>
@@ -47,6 +51,17 @@ html[data-lang="en"] [data-l="es"], html[data-lang="es"] [data-l="en"] { display
     </div>
     <div></div>
   </div></section>
+
+  <div class="ancho">
+    <div class="trailer" data-l="en">
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Zre5nOikwHQ" title="Spark: Neon Idle — Trailer" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <p class="aviso">Coming soon — in review on Google Play</p>
+    </div>
+    <div class="trailer" data-l="es">
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/UDG_FKHIm04" title="Chispa (Spark: Neon Idle) — Tráiler" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <p class="aviso">Muy pronto — en verificación en Google Play</p>
+    </div>
+  </div>
 
   <div class="ancho">
   <h2 id="about"><span data-l="en">THE GAME</span><span data-l="es">EL JUEGO</span></h2>
