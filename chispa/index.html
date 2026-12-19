@@ -1,65 +1,118 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chispa (working title) – SacerdoteX</title>
-<meta name="description" content="Chispa (working title): a neon idle clicker about growing an AI from a single spark. In development, coming soon to Google Play.">
-<meta property="og:title" content="Chispa (working title) – a game by SacerdoteX">
-<meta property="og:description" content="A neon idle clicker about growing an AI from a single spark. In development, coming soon to Google Play.">
-<meta property="og:image" content="https://sacerdotexx.github.io/img/chispa-keyart.jpg">
+<title>Spark: Neon Idle – SacerdoteX</title>
+<meta name="description" content="Spark: Neon Idle (Chispa in Spanish) – a neon idle clicker where you grow an AI from a single spark. Free, with optional rewarded ads. Coming soon to Google Play.">
+<meta property="og:title" content="Spark: Neon Idle – a game by SacerdoteX">
+<meta property="og:description" content="Tap the core on the beat, buy machines through the eras of computing and grow an AI from a single spark. Coming soon to Google Play.">
+<meta property="og:image" content="https://sacerdotexx.github.io/img/spark-og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sacerdotexx.github.io/chispa/">
+<link rel="canonical" href="https://sacerdotexx.github.io/chispa/">
 <meta name="google-adsense-account" content="ca-pub-6968306273270820">
 <script src="../anuncios.js" defer></script>
-<link rel="icon" href="../img/agentes-icon.png">
+<link rel="icon" href="../img/spark-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../estilo.css">
+<style>
+html[data-lang="en"] [data-l="es"], html[data-lang="es"] [data-l="en"] { display: none !important; }
+.idioma { background: transparent; color: var(--cian); border: 1px solid var(--cian); border-radius: 3px; padding: 2px 9px; font: inherit; cursor: pointer; }
+.icono { width: 96px; height: 96px; border-radius: 22px; border: 1px solid var(--borde); display: block; margin: 0 0 14px; }
+.capturas { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.capturas img { width: 100%; height: auto; display: block; border: 1px solid var(--borde); border-radius: 6px; }
+.versiones { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.versiones .caja h3 { margin-top: 0; }
+</style>
 </head>
 <body>
 <header class="barra"><div class="ancho">
   <a class="marca" href="../"><img src="../img/logo.png" alt="SACERDOTEX" height="30"></a>
-  <nav aria-label="Main"><a href="../">All games</a><a href="#game">The game</a><a href="#shots">Screenshots</a><a href="#status">Status</a></nav>
+  <nav aria-label="Main"><a href="../"><span data-l="en">All games</span><span data-l="es">Juegos</span></a><a href="#play"><span data-l="en">How it plays</span><span data-l="es">Cómo se juega</span></a><a href="#shots"><span data-l="en">Screenshots</span><span data-l="es">Capturas</span></a><a href="#versions"><span data-l="en">Free &amp; PRO</span><span data-l="es">Gratis y PRO</span></a><a href="privacy.html"><span data-l="en">Privacy</span><span data-l="es">Privacidad</span></a><button type="button" class="idioma" id="idioma" aria-label="Language">ES</button></nav>
 </div></header>
 
 <main>
-  <section class="hero" id="game" style="--hero:url(../img/chispa-keyart.jpg)"><div class="ancho">
+  <section class="hero" id="game" style="--hero:url(../img/spark-hero.jpg)"><div class="ancho">
     <div>
-      <span class="etiqueta pronto">IN DEVELOPMENT · COMING SOON TO GOOGLE PLAY</span>
-      <h1>Chispa</h1>
-      <p class="lema">One spark. Tap it, feed it, and watch it grow into something that thinks.</p>
-      <p class="nota">A neon idle clicker for your phone, played with one thumb. Working title: the final name will be announced with the release.</p>
+      <img class="icono" src="../img/spark-icon.png" width="96" height="96" alt="Spark app icon: a glowing neon core in a metal ring">
+      <span class="etiqueta pronto"><span data-l="en">COMING SOON · GOOGLE PLAY CLOSED TEST</span><span data-l="es">PRÓXIMAMENTE · PRUEBA CERRADA EN GOOGLE PLAY</span></span>
+      <h1><span data-l="en">Spark</span><span data-l="es">Chispa</span></h1>
+      <p class="nota"><span data-l="en">Neon Idle</span><span data-l="es">Idle de neón · en inglés: Spark</span></p>
+      <p class="lema"><span data-l="en">One spark. Tap it on the beat, feed it, and watch it grow into something that thinks.</span><span data-l="es">Una chispa. Tócala a compás, aliméntala y mira cómo se convierte en algo que piensa.</span></p>
+      <div class="botones">
+        <span class="boton apagado" aria-disabled="true"><span data-l="en">Google Play · Coming soon</span><span data-l="es">Google Play · Próximamente</span></span>
+      </div>
     </div>
     <div></div>
   </div></section>
 
   <div class="ancho">
-  <h2>THE GAME</h2>
+  <h2 id="about"><span data-l="en">THE GAME</span><span data-l="es">EL JUEGO</span></h2>
   <div class="caja">
-    <p>You start with a core and a single spark. Every tap makes more. Sparks buy machines that tap for you: a mechanical keyboard, a phosphor terminal, a desktop GPU and whatever comes after.</p>
-    <p>Your machine moves through the eras of computing, from rules to language and beyond. When a run has given all it can, you start a new training run: you lose the machines, keep what was learned, and pick a trait that changes the rules of the next one.</p>
-    <p>Come back every day and the streak pays more. Miss a day and you get one pardon a week.</p>
+    <p data-l="en">A vertical neon idle clicker for your phone, played with one thumb. You start with a core and a single spark, and every tap makes more. Sparks buy machines that tap for you, era after era, until your AI starts to think.</p>
+    <p data-l="es">Un idle clicker de neón en vertical para el móvil, con un solo pulgar. Empiezas con un núcleo y una sola chispa, y cada toque crea más. Las chispas compran máquinas que tocan por ti, era tras era, hasta que tu IA empieza a pensar.</p>
   </div>
 
-  <h2 id="shots">SCREENSHOTS</h2>
-  <div class="rejilla">
-    <img src="../img/chispa-1.jpg" width="432" height="655" loading="lazy" alt="The core and the first machines: mechanical keyboard, phosphor terminal and desktop GPU">
-    <img src="../img/chispa-2.jpg" width="432" height="655" loading="lazy" alt="Upgrades: neon finger, critical pulse and musician's ear">
-    <img src="../img/chispa-3.jpg" width="432" height="655" loading="lazy" alt="Training: progress towards the next generation and a new training run">
-    <img src="../img/chispa-4.jpg" width="432" height="655" loading="lazy" alt="Pick a trait for your next run">
+  <h2 id="play"><span data-l="en">HOW IT PLAYS</span><span data-l="es">CÓMO SE JUEGA</span></h2>
+  <ul class="puntos">
+    <li><b data-l="en">Tap on the beat</b><span data-l="en">Hit the core as the ring closes: a streak of on-beat taps boosts each tap by up to +50 %.</span><b data-l="es">Toca a compás</b><span data-l="es">Toca el núcleo cuando el anillo se cierra: una racha de toques a compás multiplica cada toque hasta un +50 %.</span></li>
+    <li><b data-l="en">Climb the eras</b><span data-l="en">Buy generators from mechanical keyboards and phosphor terminals up to models that think. Upgrades make taps, crits and streaks stronger.</span><b data-l="es">Sube por las eras</b><span data-l="es">Compra generadores, desde teclados mecánicos y terminales de fósforo hasta modelos que piensan. Las Mejoras potencian toques, críticos y rachas.</span></li>
+    <li><b data-l="en">Automate with IaC</b><span data-l="en">Plan, then apply: let the system buy and tap for you while you decide what matters.</span><b data-l="es">Automatiza con IaC</b><span data-l="es">Planifica y aplica: deja que el sistema compre y toque por ti mientras decides lo importante.</span></li>
+    <li><b data-l="en">Train, restart, grow</b><span data-l="en">A new training run resets your machines but gives engrams. The first one gives +70 % production forever. Pick a trait that changes the rules of the next run.</span><b data-l="es">Entrena, reinicia, crece</b><span data-l="es">Un nuevo entrenamiento reinicia tus máquinas, pero te da engramas. El primero da +70 % de producción para siempre. Elige un rasgo que cambie las reglas de la siguiente partida.</span></li>
+    <li><b data-l="en">Come back every day</b><span data-l="en">A daily wheel, a streak chest that pays more each day, and progress while you are away (50 %, up to 8 hours).</span><b data-l="es">Vuelve cada día</b><span data-l="es">Rueda diaria, cofre de racha que paga más cada día y progreso mientras no estás (50 %, hasta 8 horas).</span></li>
+    <li><b data-l="en">Neon look, original music</b><span data-l="en">Pixel-neon machines, glowing effects and a soundtrack made for the game.</span><b data-l="es">Neón y música propia</b><span data-l="es">Máquinas de neón pixelado, efectos brillantes y una banda sonora hecha para el juego.</span></li>
+  </ul>
+
+  <h2 id="shots"><span data-l="en">SCREENSHOTS</span><span data-l="es">CAPTURAS</span></h2>
+  <div class="capturas">
+    <img src="../img/spark-1.webp" width="540" height="960" loading="lazy" alt="Machines by era: mechanical keyboard, phosphor terminal, GPU, rack and cluster">
+    <img src="../img/spark-2.webp" width="540" height="960" loading="lazy" alt="Upgrades: neon finger, critical pulse and musician's ear">
+    <img src="../img/spark-3.webp" width="540" height="960" loading="lazy" alt="Training: progress towards AGI and a new training run with engrams">
+    <img src="../img/spark-4.webp" width="540" height="960" loading="lazy" alt="The inference wheel with tokens and a spin button">
+    <img src="../img/spark-5.webp" width="540" height="960" loading="lazy" alt="While you were away: offline earnings and the daily streak chest">
+    <img src="../img/spark-6.webp" width="540" height="960" loading="lazy" alt="Pick a trait for your next run">
   </div>
-  <p class="nota">Screenshots from a development build. Everything may change.</p>
+  <p class="nota"><span data-l="en">Screenshots from the Spanish build of the game; Spark ships in English and Spanish.</span><span data-l="es">Capturas de la versión en castellano; el juego sale en inglés y en castellano.</span></p>
 
   <div class="divisor" aria-hidden="true"></div>
-  <h2 id="status">STATUS</h2>
+  <h2 id="versions"><span data-l="en">FREE &amp; PRO</span><span data-l="es">GRATIS Y PRO</span></h2>
+  <div class="versiones">
+    <div class="caja">
+      <h3><span data-l="en">Free</span><span data-l="es">Gratis</span></h3>
+      <p data-l="en">The full game, with optional rewarded video ads: you choose to watch one in exchange for a bonus. Never forced.</p>
+      <p data-l="es">El juego completo, con anuncios de vídeo con premio opcionales: tú eliges verlos a cambio de una bonificación. Nunca obligatorios.</p>
+    </div>
+    <div class="caja">
+      <h3>PRO · 1,99</h3>
+      <p data-l="en">The same game with no ads at all, for a one-time price of 1.99.</p>
+      <p data-l="es">El mismo juego sin ningún anuncio, por un pago único de 1,99.</p>
+    </div>
+  </div>
+  <p class="nota"><span data-l="en">Both versions are planned for Google Play; the closed test comes first and there is no download yet.</span><span data-l="es">Ambas versiones están previstas en Google Play; primero va la prueba cerrada y aún no hay descarga.</span></p>
+
+  <div class="divisor" aria-hidden="true"></div>
+  <h2><span data-l="en">ABOUT</span><span data-l="es">ACERCA DE</span></h2>
   <div class="caja">
-    <p><strong>In development.</strong> The first public test will be on Android through Google Play. There is no download yet.</p>
-    <p>Want to know when it opens? Follow <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a> or <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram · @sacerdotex</a>. Meanwhile you can play <a href="../agentes/">Agents: Night Shift</a>.</p>
+    <p><strong><span data-l="en">A game by SacerdoteX.</span><span data-l="es">Un juego de SacerdoteX.</span></strong> <span data-l="en">Design, writing and code are our own. Base images and music were generated with AI tools and then edited. Everything is saved on your device: no account needed.</span><span data-l="es">Diseño, textos y código son propios. Las imágenes base y la música se generaron con herramientas de IA y luego se editaron. Todo se guarda en tu dispositivo: no hace falta cuenta.</span></p>
+    <p><span data-l="en">Follow the release on</span><span data-l="es">Sigue el lanzamiento en</span> <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a> · <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram · @sacerdotex</a>. <span data-l="en">Meanwhile you can play</span><span data-l="es">Mientras tanto puedes jugar a</span> <a href="../agentes/">Agents: Night Shift</a>. <a href="privacy.html"><span data-l="en">Privacy policy</span><span data-l="es">Política de privacidad</span></a></p>
   </div>
   </div>
+  <div class="sx-ad" data-slot="6233349663"></div>
 </main>
 
 <footer><div class="ancho">
-  <a href="#" onclick="sxOpcionesAnuncios();return false">Ad choices</a> ·   © 2026 SacerdoteX · <a href="privacy.html">Privacy policy</a> · <a href="../enjambre/privacy.html">Privacy (Enjambre)</a> · <a href="https://sacerdotex.itch.io/agentes">itch.io</a> · <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram @sacerdotex</a> · <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a> · Contact: <a href="https://github.com/SacerdoteXX/sacerdotexx.github.io/issues">open an issue</a>
+  <a href="#" onclick="sxOpcionesAnuncios();return false">Ad choices</a> ·   © 2026 SacerdoteX · <a href="privacy.html">Privacy policy / Privacidad</a> · <a href="../agentes/privacy.html">Privacy (Agents)</a> · <a href="../enjambre/privacy.html">Privacy (Enjambre)</a> · <a href="https://sacerdotex.itch.io">itch.io</a> · <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram @sacerdotex</a> · <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a> · <a href="https://github.com/SacerdoteXX/sacerdotexx.github.io/issues">Contact</a>
 </div></footer>
+<script>
+(function(){
+  var h=document.documentElement, b=document.getElementById('idioma'), T={en:'Spark: Neon Idle – SacerdoteX',es:'Chispa – Idle de neón – SacerdoteX'};
+  function set(l){h.setAttribute('data-lang',l);h.lang=l;b.textContent=l==='en'?'ES':'EN';document.title=T[l];try{localStorage.setItem('sx_lang',l)}catch(e){}}
+  var s=null;try{s=localStorage.getItem('sx_lang')}catch(e){}
+  set(s||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en'));
+  b.addEventListener('click',function(){set(h.getAttribute('data-lang')==='en'?'es':'en')});
+})();
+</script>
 </body>
 </html>
