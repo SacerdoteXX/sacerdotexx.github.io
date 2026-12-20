@@ -5,7 +5,7 @@
 //   0 iniciar · 1 ¿hay portal? · 2 se esta jugando · 3 parado · 4 celebracion
 //   5 anuncio entre turnos · 6 anuncio con recompensa · 7 estado del anuncio (0 nada, 1 en marcha, 2 visto, 3 fallo)
 //   8 ¿el portal manda silencio? · 9 ¿el portal dice que el idioma es español?
-var CG_ANUNCIOS = false;      // (09-12) envío «Basic Launch»: no se permiten anuncios ni botones de recompensa. Poner true al pasar a «Full».
+var CG_ANUNCIOS = true;      // (19-12) política del dueño: anuncios del portal metidos; en «Basic Launch» el portal no los sirve y el juego sigue sin castigo (adError)
 var __cgp = { iniciando: false, activo: false, anuncio: 0, llamadas: 0 };
 function cgp(orden) {
   __cgp.llamadas++;                                  // cuántas veces ha preguntado el juego (para comprobarlo desde la consola)
@@ -51,7 +51,7 @@ function cgp(orden) {
   } catch (e) { console.log("cgp: error", e); if (Math.round(orden) === 7) return 3; }
   return 0;
 }
-../../../../../../compilados/web/Agentes-demo-github.zip
+../../../../../../compilados/web/Agentes-web.zip
 [LLVM-OPERAGX]
 EMSDKDir="c:/source/emsdk/emsdk.bat"
 [OperaGX]
