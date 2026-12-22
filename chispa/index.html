@@ -125,7 +125,7 @@ html[data-lang="en"] [data-l="es"], html[data-lang="es"] [data-l="en"] { display
   var h=document.documentElement, b=document.getElementById('idioma'), T={en:'Spark: Neon Idle – SacerdoteX',es:'Chispa – Idle de neón – SacerdoteX'};
   function set(l){h.setAttribute('data-lang',l);h.lang=l;b.textContent=l==='en'?'ES':'EN';document.title=T[l];try{localStorage.setItem('sx_lang',l)}catch(e){}}
   var s=null;try{s=localStorage.getItem('sx_lang')}catch(e){}
-  set(/[?&]lang=es/.test(location.search)?'es':(s==='es'||s==='en'?s:'en'));
+  var q=(location.search.match(/[?&]lang=(en|es)/)||[])[1];set(q||(s==='es'||s==='en'?s:'es'));
   b.addEventListener('click',function(){set(h.getAttribute('data-lang')==='en'?'es':'en')});
 })();
 </script>

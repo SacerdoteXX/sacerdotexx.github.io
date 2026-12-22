@@ -1,4 +1,4 @@
-/* Selector de idioma EN/ES. Inglés por defecto; se recuerda la elección (sx_lang) y ?lang=es la fuerza. */
+/* Selector de idioma EN/ES. Castellano por defecto; se recuerda la elección (sx_lang) y ?lang=es la fuerza. */
 (function () {
   var h = document.documentElement, b = document.getElementById('idioma');
   var els = [].slice.call(document.querySelectorAll('[data-es]'));
@@ -18,7 +18,7 @@
   }
   var q = (location.search.match(/[?&]lang=(en|es)/) || [])[1], s = null;
   try { s = localStorage.getItem('sx_lang'); } catch (e) {}
-  var l = q || (s === 'es' || s === 'en' ? s : 'en');
+  var l = q || (s === 'es' || s === 'en' ? s : 'es');
   if (l === 'es') set('es'); else { h.setAttribute('data-lang', 'en'); if (b) { b.textContent = 'ES'; b.setAttribute('title', 'Ver en castellano'); } }
   if (b) b.addEventListener('click', function () { set(h.getAttribute('data-lang') === 'es' ? 'en' : 'es'); });
 })();
