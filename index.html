@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-title-es="SacerdoteX – juegos indie" data-desc-es="SacerdoteX hace juegos indie pequeños y afilados con humor negro y pixel art: Agents: Night Shift, Enjambre.exe y Mi piso de 11 m².">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,22 +14,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
+<script src="idioma.js" defer></script>
 </head>
 <body>
 <header class="barra"><div class="ancho">
   <a class="marca" href="./"><img src="img/logo.png" alt="SACERDOTEX" height="30"></a>
-  <nav aria-label="Main"><a href="#games">Games</a><a href="#about">About</a><a href="https://sacerdotex.itch.io">itch.io</a><a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a><a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram</a></nav>
+  <nav aria-label="Main"><a href="#games" data-es="Juegos">Games</a><a href="#about" data-es="Acerca de">About</a><a href="https://sacerdotex.itch.io">itch.io</a><a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a><a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram</a></nav>
+  <button class="idioma" id="idioma" type="button" aria-label="Language / Idioma">ES</button>
 </div></header>
 
 <main>
   <section class="hero" style="--hero:url(img/hero.jpg)"><div class="ancho">
     <div>
-      <span class="etiqueta">NEW · FREE DEMO</span>
+      <span class="etiqueta" data-es="NOVEDAD · DEMO GRATIS">NEW · FREE DEMO</span>
       <h1>Agents: Night Shift</h1>
-      <p class="lema">Six AI agents work the night for you. Give them too much freedom and they stop asking permission.</p>
+      <p class="lema" data-es="Seis agentes de IA trabajan la noche por ti. Dales demasiada libertad y dejarán de pedirte permiso.">Six AI agents work the night for you. Give them too much freedom and they stop asking permission.</p>
       <div class="botones">
-        <a class="boton" href="agentes/jugar/">Play the demo</a>
-        <a class="boton hueco" href="agentes/">About the game</a>
+        <a class="boton" href="agentes/jugar/" data-es="Jugar a la demo">Play the demo</a>
+        <a class="boton hueco" href="agentes/" data-es="Sobre el juego">About the game</a>
       </div>
     </div>
     <div></div>
@@ -37,65 +39,65 @@
 
   <div class="ancho">
   <section class="autor">
-    <img src="img/sacerdotex.png" width="220" height="220" alt="SacerdoteX, pixel art portrait on a CRT monitor">
-    <p>Games made by <b>SacerdoteX</b></p>
+    <img src="img/sacerdotex.png" width="220" height="220" alt="SacerdoteX, pixel art portrait on a CRT monitor" data-es-alt="SacerdoteX, retrato en pixel art sobre un monitor CRT">
+    <p data-es="Juegos hechos por &lt;b&gt;SacerdoteX&lt;/b&gt;">Games made by <b>SacerdoteX</b></p>
   </section>
-  <h2 id="games">GAMES</h2>
+  <h2 id="games" data-es="JUEGOS">GAMES</h2>
   <div class="juegos">
     <article class="juego">
-      <a href="agentes/"><img src="img/agentes-1.jpg" width="960" height="540" loading="lazy" alt="Agents: Night Shift – six agent monitors during a shift"></a>
+      <a href="agentes/"><img src="img/agentes-1.jpg" width="960" height="540" loading="lazy" alt="Agents: Night Shift – six agent monitors during a shift" data-es-alt="Agents: Night Shift: seis monitores de agentes durante un turno"></a>
       <div class="cuerpo">
         <h3>Agents: Night Shift</h3>
-        <p>Watch six AIs, cut them off in time and survive the shift. Attention, nerve and dark humour.</p>
-        <div class="enlaces"><a href="agentes/jugar/">Free demo</a><a href="https://sacerdotex.itch.io/agentes">itch.io</a><a href="agentes/privacy.html">Privacy</a></div>
+        <p data-es="Vigila a seis IAs, córtalas a tiempo y sobrevive al turno. Atención, sangre fría y humor negro.">Watch six AIs, cut them off in time and survive the shift. Attention, nerve and dark humour.</p>
+        <div class="enlaces"><a href="agentes/jugar/" data-es="Demo gratis">Free demo</a><a href="https://sacerdotex.itch.io/agentes">itch.io</a><a href="agentes/privacy.html" data-es="Privacidad">Privacy</a></div>
       </div>
     </article>
     <article class="juego">
-      <a href="https://sacerdotex.itch.io/enjambre-exe"><img src="img/enjambre.jpg" width="630" height="500" loading="lazy" alt="Enjambre.exe – a night shift against 1,200 AI agents"></a>
+      <a href="https://sacerdotex.itch.io/enjambre-exe"><img src="img/enjambre.jpg" width="630" height="500" loading="lazy" alt="Enjambre.exe – a night shift against 1,200 AI agents" data-es-alt="Enjambre.exe: un turno de noche contra 1.200 agentes de IA"></a>
       <div class="cuerpo">
         <h3>Enjambre.exe</h3>
-        <p>Tower defence on the night shift: hold the server against a swarm of 1,200 AI agents, ransomware and phishing.</p>
-        <div class="enlaces"><a href="https://sacerdotex.itch.io/enjambre-exe">Play free on itch.io</a><a href="enjambre/privacy.html">Privacy</a></div>
+        <p data-es="Defensa de torres en el turno de noche: protege el servidor de un enjambre de 1.200 agentes de IA, ransomware y phishing.">Tower defence on the night shift: hold the server against a swarm of 1,200 AI agents, ransomware and phishing.</p>
+        <div class="enlaces"><a href="https://sacerdotex.itch.io/enjambre-exe" data-es="Juega gratis en itch.io">Play free on itch.io</a><a href="enjambre/privacy.html" data-es="Privacidad">Privacy</a></div>
       </div>
     </article>
     <article class="juego">
-      <a href="https://sacerdotex.itch.io/mi-piso-de-11-m2"><img src="img/piso.jpg" width="630" height="500" loading="lazy" alt="Mi piso de 11 m² – fit your whole life into a tiny flat"></a>
+      <a href="https://sacerdotex.itch.io/mi-piso-de-11-m2"><img src="img/piso.jpg" width="630" height="500" loading="lazy" alt="Mi piso de 11 m² – fit your whole life into a tiny flat" data-es-alt="Mi piso de 11 m²: mete toda tu vida en un piso diminuto"></a>
       <div class="cuerpo">
         <h3>Mi piso de 11 m²</h3>
-        <p>A puzzle about fitting your whole life into eleven square metres while the rent goes up.</p>
-        <div class="enlaces"><a href="https://sacerdotex.itch.io/mi-piso-de-11-m2">Play free on itch.io</a></div>
+        <p data-es="Un puzle sobre meter toda tu vida en once metros cuadrados mientras sube el alquiler.">A puzzle about fitting your whole life into eleven square metres while the rent goes up.</p>
+        <div class="enlaces"><a href="https://sacerdotex.itch.io/mi-piso-de-11-m2" data-es="Juega gratis en itch.io">Play free on itch.io</a></div>
       </div>
     </article>
     <article class="juego">
-      <a href="chispa/"><img src="img/spark-card.jpg" width="630" height="500" loading="lazy" alt="Spark / Chispa – a neon idle clicker about growing an AI from a single spark"></a>
+      <a href="chispa/"><img src="img/spark-card.jpg" width="630" height="500" loading="lazy" alt="Spark / Chispa – a neon idle clicker about growing an AI from a single spark" data-es-alt="Spark / Chispa: un idle clicker de neón sobre hacer crecer una IA desde una chispa"></a>
       <div class="cuerpo">
-        <h3>Spark / Chispa <span class="etiqueta pronto">COMING SOON</span></h3>
-        <p>A neon idle clicker for your phone: tap the core on the beat and grow an AI from a single spark. Coming soon to Google Play. · Idle de neón: de una chispa a una IA que piensa.</p>
-        <div class="enlaces"><a href="chispa/">See the game</a><a href="chispa/privacy.html">Privacy</a></div>
+        <h3>Spark / Chispa <span class="etiqueta pronto" data-es="PRÓXIMAMENTE">COMING SOON</span></h3>
+        <p data-es="Un idle clicker de neón para el móvil: toca el núcleo a compás y haz crecer una IA desde una sola chispa. Próximamente en Google Play.">A neon idle clicker for your phone: tap the core on the beat and grow an AI from a single spark. Coming soon to Google Play. · Idle de neón: de una chispa a una IA que piensa.</p>
+        <div class="enlaces"><a href="chispa/" data-es="Ver el juego">See the game</a><a href="chispa/privacy.html" data-es="Privacidad">Privacy</a></div>
       </div>
     </article>
   </div>
 
   <div class="divisor" aria-hidden="true"></div>
-  <h2 id="follow">FOLLOW</h2>
+  <h2 id="follow" data-es="SÍGUENOS">FOLLOW</h2>
   <div class="seguir">
-    <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">▶ YouTube · trailers</a>
-    <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram · making of</a>
-    <a href="https://sacerdotex.itch.io" rel="me noopener">itch.io · play</a>
+    <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener" data-es="▶ YouTube · tráileres">▶ YouTube · trailers</a>
+    <a href="https://www.instagram.com/sacerdotex/" rel="me noopener" data-es="Instagram · cómo se hace">Instagram · making of</a>
+    <a href="https://sacerdotex.itch.io" rel="me noopener" data-es="itch.io · jugar">itch.io · play</a>
   </div>
 
-  <h2 id="about">ABOUT</h2>
+  <h2 id="about" data-es="ACERCA DE">ABOUT</h2>
   <div class="caja">
-    <p>SacerdoteX is a one-person studio making small, sharp games about the things that keep us up at night: work, rent and machines that do not sleep. Design, writing and code are our own. Base images and music were generated with AI tools and then edited.</p>
-    <p>Watch the trailers on <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a> and follow the making of the games on <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram · @sacerdotex</a>.</p>
-    <p class="nota">Questions, bugs or privacy requests: <a href="https://github.com/SacerdoteXX/sacerdotexx.github.io/issues">open an issue</a>.</p>
+    <p data-es="SacerdoteX es un estudio de una sola persona que hace juegos pequeños y afilados sobre lo que nos quita el sueño: el trabajo, el alquiler y las máquinas que no duermen. El diseño, la escritura y el código son propios. Las imágenes base y la música se generaron con herramientas de IA y después se editaron.">SacerdoteX is a one-person studio making small, sharp games about the things that keep us up at night: work, rent and machines that do not sleep. Design, writing and code are our own. Base images and music were generated with AI tools and then edited.</p>
+    <p data-es="Mira los tráileres en &lt;a href=&quot;https://www.youtube.com/@SacerdoteXGames&quot; rel=&quot;me noopener&quot;&gt;YouTube&lt;/a&gt; y sigue cómo se hacen los juegos en &lt;a href=&quot;https://www.instagram.com/sacerdotex/&quot; rel=&quot;me noopener&quot;&gt;Instagram · @sacerdotex&lt;/a&gt;.">Watch the trailers on <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a> and follow the making of the games on <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram · @sacerdotex</a>.</p>
+    <p class="nota" data-es="Preguntas, errores o solicitudes de privacidad: &lt;a href=&quot;https://github.com/SacerdoteXX/sacerdotexx.github.io/issues&quot;&gt;abre una incidencia&lt;/a&gt;.">Questions, bugs or privacy requests: <a href="https://github.com/SacerdoteXX/sacerdotexx.github.io/issues">open an issue</a>.</p>
   </div>
   </div>
   <div class="sx-ad" data-slot="6233349663"></div>
 </main>
 
 <footer><div class="ancho">
-  <a href="#" onclick="sxOpcionesAnuncios();return false">Ad choices</a> ·   © 2026 SacerdoteX · <a href="agentes/privacy.html">Privacy (Agents)</a> · <a href="chispa/privacy.html">Privacy (Spark)</a> · <a href="enjambre/privacy.html">Privacy (Enjambre)</a> · <a href="https://sacerdotex.itch.io">itch.io</a> · <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a> · <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram @sacerdotex</a>
+  <a href="#" onclick="sxOpcionesAnuncios();return false" data-es="Opciones de anuncios">Ad choices</a> ·   © 2026 SacerdoteX · <a href="agentes/privacy.html" data-es="Privacidad (Agents)">Privacy (Agents)</a> · <a href="chispa/privacy.html" data-es="Privacidad (Spark)">Privacy (Spark)</a> · <a href="enjambre/privacy.html" data-es="Privacidad (Enjambre)">Privacy (Enjambre)</a> · <a href="https://sacerdotex.itch.io">itch.io</a> · <a href="https://www.youtube.com/@SacerdoteXGames" rel="me noopener">YouTube</a> · <a href="https://www.instagram.com/sacerdotex/" rel="me noopener">Instagram @sacerdotex</a>
 </div></footer>
 </body>
 </html>

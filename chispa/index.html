@@ -54,12 +54,12 @@ html[data-lang="en"] [data-l="es"], html[data-lang="es"] [data-l="en"] { display
 
   <div class="ancho">
     <div class="trailer" data-l="en">
-      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/PbzjmkcRiZ4" title="Spark: Neon Idle — Gameplay trailer" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-      <p class="aviso">Coming soon — in review on Google Play · <a href="https://youtube.com/shorts/FOdNbcvzK2I" rel="noopener">Short (vertical)</a></p>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3nNwEzkZdJQ" title="Spark: Neon Idle — Official Trailer (EN)" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <p class="aviso">Coming soon — in review on Google Play · <a href="https://youtube.com/shorts/hki7AkLyCwU" rel="noopener">Short (vertical)</a></p>
     </div>
     <div class="trailer" data-l="es">
-      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/38AMCzlU9dk" title="Chispa (Spark: Neon Idle) — Tráiler de juego" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-      <p class="aviso">Muy pronto — en verificación en Google Play · <a href="https://youtube.com/shorts/Y9qH-cP1V6Q" rel="noopener">Short (vertical)</a></p>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/76bwWY534YM" title="Spark: Neon Idle — Tráiler oficial (ES)" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <p class="aviso">Muy pronto — en verificación en Google Play · <a href="https://youtube.com/shorts/YOEKyzolt7A" rel="noopener">Short (vertical)</a></p>
     </div>
   </div>
 
@@ -125,7 +125,7 @@ html[data-lang="en"] [data-l="es"], html[data-lang="es"] [data-l="en"] { display
   var h=document.documentElement, b=document.getElementById('idioma'), T={en:'Spark: Neon Idle – SacerdoteX',es:'Chispa – Idle de neón – SacerdoteX'};
   function set(l){h.setAttribute('data-lang',l);h.lang=l;b.textContent=l==='en'?'ES':'EN';document.title=T[l];try{localStorage.setItem('sx_lang',l)}catch(e){}}
   var s=null;try{s=localStorage.getItem('sx_lang')}catch(e){}
-  set(s||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en'));
+  set(/[?&]lang=es/.test(location.search)?'es':(s==='es'||s==='en'?s:'en'));
   b.addEventListener('click',function(){set(h.getAttribute('data-lang')==='en'?'es':'en')});
 })();
 </script>
