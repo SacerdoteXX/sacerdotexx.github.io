@@ -15,6 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../estilo.css">
 <script src="../idioma.js" defer></script>
+<style>html[data-lang="es"] .tr-en, html:not([data-lang="es"]) .tr-es { display: none !important; }</style>
 </head>
 <body>
 <header class="barra"><div class="ancho">
@@ -41,19 +42,18 @@
   <div class="ancho">
 
   <h2 data-es="TRÁILER">TRAILER</h2>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/5CkLDZAra8c" title="Agents 1.2.1 – trailer (English)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-  <p class="nota">Trailer in English (Agents 1.2.1): <a href="https://youtu.be/5CkLDZAra8c" rel="noopener">youtu.be/5CkLDZAra8c</a> · en español: <a href="https://youtu.be/MogDGx4Xdts" rel="noopener">youtu.be/MogDGx4Xdts</a> · <a href="https://youtu.be/D_r1sF9gFlc" rel="noopener">1.1 update trailer</a> · <a href="https://youtu.be/XMV0vp8751M" rel="noopener">launch trailer EN</a> · <a href="https://youtu.be/Zp7osGtzPY8" rel="noopener">tráiler de lanzamiento ES</a></p>
-  <p><strong>New in 1.1 «New Shift»:</strong> the agents now face you, blink, talk and warn you before they blow. Watch the update trailer in <a href="https://youtu.be/D_r1sF9gFlc" rel="noopener">English</a> or <a href="https://youtu.be/6Xc3x7J-xJw" rel="noopener">en español</a>.</p>
+  <div class="video tr-en"><iframe src="https://www.youtube-nocookie.com/embed/5CkLDZAra8c" title="Agents: Night Shift – trailer (English)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <div class="video tr-es"><iframe src="https://www.youtube-nocookie.com/embed/MogDGx4Xdts" title="Agentes: Night Shift – tráiler (castellano)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 
   <div class="divisor" aria-hidden="true"></div>
   <h2 id="android" data-es="ANDROID · BETA CERRADA">ANDROID · CLOSED BETA</h2>
   <div class="caja">
-    <p>The Android versions are on Google Play in <b>closed testing</b> while we finish the release: the free <strong>Agents</strong> (with ads) and <strong>Agents PRO</strong> (paid, no ads). To try them you need to be on the tester list.</p>
+    <p data-es="Las versiones de Android están en Google Play en &lt;b&gt;prueba cerrada&lt;/b&gt; mientras terminamos el lanzamiento: &lt;strong&gt;Agentes&lt;/strong&gt;, gratis con anuncios, y &lt;strong&gt;Agentes PRO&lt;/strong&gt;, de pago y sin anuncios. Para probarlas hay que estar en la lista de testers.">The Android versions are on Google Play in <b>closed testing</b> while we finish the release: the free <strong>Agents</strong> (with ads) and <strong>Agents PRO</strong> (paid, no ads). To try them you need to be on the tester list.</p>
     <ol>
-      <li>Join the tester group: <a href="https://groups.google.com/g/agents-night-shift-testers">groups.google.com/g/agents-night-shift-testers</a></li>
-      <li>Then opt in and install: <a href="https://play.google.com/apps/testing/com.sacerdotex.agentes">play.google.com/apps/testing/com.sacerdotex.agentes</a> (and the PRO track: <a href="https://play.google.com/apps/testing/com.sacerdotex.agentespro">…agentespro</a>)</li>
+      <li><span data-es="Únete al grupo de testers:">Join the tester group:</span> <a href="https://groups.google.com/g/agents-night-shift-testers">groups.google.com/g/agents-night-shift-testers</a></li>
+      <li><span data-es="Después apúntate e instala:">Then opt in and install:</span> <a href="https://play.google.com/apps/testing/com.sacerdotex.agentes">play.google.com/apps/testing/com.sacerdotex.agentes</a> (PRO: <a href="https://play.google.com/apps/testing/com.sacerdotex.agentespro">…agentespro</a>)</li>
     </ol>
-    <p class="nota">The public Play Store page is not open yet, so the links above only work for accounts already added to the test. Keep the app installed for 14 days: that is what Google asks of a closed test, and testers who finish get a thank-you (a key for the full Windows version or the Android PRO).</p>
+    <p class="nota" data-es="La página pública de Play aún no está abierta, así que esos enlaces solo funcionan para las cuentas ya añadidas a la prueba. Mantén la app instalada 14 días, que es lo que pide Google, y quien termine recibe un detalle (una clave de la versión completa de Windows o la PRO de Android).">The public Play Store page is not open yet, so the links above only work for accounts already added to the test. Keep the app installed for 14 days: that is what Google asks of a closed test, and testers who finish get a thank-you (a key for the full Windows version or the Android PRO).</p>
     <p><a href="https://sacerdotex.itch.io/agentes/devlog" data-es="Notas de versión en itch.io">Release notes on itch.io</a></p>
   </div>
 
@@ -85,13 +85,17 @@
     <li data-es="&lt;b&gt;Responde rápido&lt;/b&gt;Te piden permiso. Algunas peticiones son inofensivas. Otras son un desastre que apruebas sin leer."><b>Answer fast</b>They ask for permission. Some requests are harmless. Some are a disaster you approve without reading.</li>
     <li data-es="&lt;b&gt;Corta a tiempo&lt;/b&gt;Cuando un agente se descontrola, córtalo o negocia antes de que caigan los servidores."><b>Cut in time</b>When an agent runs out of control, cut it or negotiate before the servers go down.</li>
     <li data-es="&lt;b&gt;Sobrevive al turno&lt;/b&gt;Seis departamentos, tres noches cada uno, un capataz y un CEO al que nadie ha visto."><b>Survive the shift</b>Six departments, three nights each, a foreman, and a CEO nobody has seen.</li>
+    <li data-es="&lt;b&gt;Aprende de cada noche&lt;/b&gt;Un informe te cuenta qué te ha costado más y te deja retos para la siguiente."><b>Learn from every night</b>A night report tells you what cost you most, with challenges to beat next time.</li>
+    <li data-es="&lt;b&gt;Colecciona tu plantilla&lt;/b&gt;Aspectos de robot de distintas rarezas, que se consiguen jugando en el dispensador del juego."><b>Collect your crew</b>Robot skins of different rarities, earned by playing from the in-game dispenser.</li>
+    <li data-es="&lt;b&gt;Eventos nocturnos&lt;/b&gt;Hay noches en que algo va mal en todas las pantallas a la vez."><b>Night events</b>Some nights something goes wrong on every screen at once.</li>
+    <li data-es="&lt;b&gt;Te miran&lt;/b&gt;Los agentes te miran de frente, parpadean, hablan y avisan antes de estallar."><b>They look at you</b>The agents face you, blink, talk and warn you before they blow.</li>
   </ul>
 
   <h2 data-es="CÓMO SE JUEGA">HOW TO PLAY</h2>
   <div class="caja">
-    <p>Each shift you watch six agent windows at once. Every agent has an <b>autonomy lever</b> with three positions: <b>watched (x1)</b>, <b>loose (x2)</b> and <b>free (x5)</b>. The higher the lever, the faster the money comes in &mdash; and the sooner the agent does something you will regret.</p>
-    <p>When an agent asks for permission, answer <b>YES</b> or <b>NO</b>. Read the request: the harmless ones pay, the disasters cost you. You can <b>secure the pot</b> to keep what you have earned, or gamble it with <b>double or nothing</b>. If an agent goes out of control, <b>cut it or negotiate</b> before the servers go down.</p>
-    <p>Survive three nights in each of six departments, meet the foreman, and find out who the CEO is.</p>
+    <p data-es="En cada turno vigilas seis ventanas de agentes a la vez. Cada uno tiene una &lt;b&gt;palanca de autonomía&lt;/b&gt; con tres posiciones: &lt;b&gt;vigilado (x1)&lt;/b&gt;, &lt;b&gt;suelto (x2)&lt;/b&gt; y &lt;b&gt;libre (x5)&lt;/b&gt;. Cuanto más alta, antes entra el dinero y antes hace el agente algo que lamentarás.">Each shift you watch six agent windows at once. Every agent has an <b>autonomy lever</b> with three positions: <b>watched (x1)</b>, <b>loose (x2)</b> and <b>free (x5)</b>. The higher the lever, the faster the money comes in, and the sooner the agent does something you will regret.</p>
+    <p data-es="Cuando un agente pide permiso, contesta &lt;b&gt;SÍ&lt;/b&gt; o &lt;b&gt;NO&lt;/b&gt;. Lee la petición: las inofensivas pagan y los desastres te cuestan. Puedes &lt;b&gt;asegurar el bote&lt;/b&gt; o jugártelo al &lt;b&gt;doble o nada&lt;/b&gt;. Si un agente se descontrola, &lt;b&gt;córtalo o negocia&lt;/b&gt; antes de que caigan los servidores.">When an agent asks for permission, answer <b>YES</b> or <b>NO</b>. Read the request: the harmless ones pay, the disasters cost you. You can <b>secure the pot</b> or gamble it with <b>double or nothing</b>. If an agent goes out of control, <b>cut it or negotiate</b> before the servers go down.</p>
+    <p data-es="Sobrevive tres noches en cada uno de los seis departamentos, conoce al capataz y descubre quién es el CEO.">Survive three nights in each of six departments, meet the foreman, and find out who the CEO is.</p>
   </div>
 
   <h2 data-es="PREGUNTAS FRECUENTES">FAQ</h2>
@@ -99,7 +103,7 @@
     <p data-es="&lt;b&gt;¿Es gratis?&lt;/b&gt; La demo web de aquí es gratis. La versión de Android es gratis con anuncios; la versión PRO y la versión completa para PC son de pago y no tienen anuncios."><b>Is it free?</b> The web demo here is free. The Android version is free with ads; the PRO version and the full PC version are paid and have no ads.</p>
     <p data-es="&lt;b&gt;¿Hay juego de azar real?&lt;/b&gt; No. El azar es &lt;em&gt;simulado&lt;/em&gt;, no se compra nada con dinero real y nada de lo que ganes se puede cambiar por dinero ni premios. Como simula juegos de azar, el juego está clasificado &lt;b&gt;18+&lt;/b&gt;."><b>Is there real gambling?</b> No. Chance is <em>simulated</em>, nothing is bought with real money and nothing you win can be exchanged for money or prizes. Because it simulates games of chance, the game is rated <b>18+</b>.</p>
     <p data-es="&lt;b&gt;¿Necesita cuenta?&lt;/b&gt; No. Tu progreso se guarda en tu propio dispositivo."><b>Does it need an account?</b> No. Your progress is stored on your own device.</p>
-    <p><b>Which platforms?</b> Web demo, Windows (itch.io) and Android. The Android apps are in closed beta (see <a href="#android" data-es="Android">Android</a> above); updates and release notes are posted on <a href="https://sacerdotex.itch.io/agentes/devlog">itch.io</a>.</p>
+    <p data-es="&lt;b&gt;¿En qué plataformas?&lt;/b&gt; Demo web, Windows (itch.io) y Android, de momento en beta cerrada. Las notas de versión están en &lt;a href=&quot;https://sacerdotex.itch.io/agentes/devlog&quot;&gt;itch.io&lt;/a&gt;."><b>Which platforms?</b> Web demo, Windows (itch.io) and Android, in closed beta for now. Release notes are posted on <a href="https://sacerdotex.itch.io/agentes/devlog">itch.io</a>.</p>
   </div>
 
   <h2 id="shots" data-es="CAPTURAS">SCREENSHOTS</h2>
@@ -114,7 +118,7 @@
   <h2 data-es="ACERCA DE">ABOUT</h2>
   <div class="caja">
     <p data-es="SacerdoteX es un estudio de una sola persona que hace juegos pequeños y afilados. El diseño, la escritura y el código son propios. Las imágenes base y la música se generaron con herramientas de IA y después se editaron.">SacerdoteX is a one-person studio making small, sharp games. Design, writing and code are our own. Base images and music were generated with AI tools and then edited.</p>
-    <p class="nota">The Android versions are <strong>Agents: Night Shift</strong> (free, with ads) and <strong>Agents: Night Shift PRO</strong> (paid, no ads). There are no in-app purchases: every reward is earned by playing.</p>
+    <p class="nota" data-es="Las versiones de Android son &lt;strong&gt;Agentes&lt;/strong&gt; (gratis, con anuncios) y &lt;strong&gt;Agentes PRO&lt;/strong&gt; (de pago, sin anuncios). No hay compras dentro del juego: todo premio se gana jugando.">The Android versions are <strong>Agents: Night Shift</strong> (free, with ads) and <strong>Agents: Night Shift PRO</strong> (paid, no ads). There are no in-app purchases: every reward is earned by playing.</p>
   </div>
   </div>
   <div class="sx-ad" data-slot="6233349663"></div>
