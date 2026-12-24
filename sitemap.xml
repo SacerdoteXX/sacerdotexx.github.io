@@ -2,10 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://sacerdotexx.github.io/</loc></url>
 <url><loc>https://sacerdotexx.github.io/agentes/</loc></url>
-<url><loc>https://sacerdotexx.github.io/agentes/jugar/</loc></url>
 <url><loc>https://sacerdotexx.github.io/agentes/privacy.html</loc></url>
 <url><loc>https://sacerdotexx.github.io/enjambre/privacy.html</loc></url>
 <url><loc>https://sacerdotexx.github.io/chispa/</loc></url>
 <url><loc>https://sacerdotexx.github.io/chispa/privacy.html</loc></url>
-<url><loc>https://sacerdotexx.github.io/spark/</loc></url>
+<url><loc>https://sacerdotexx.github.io/guias/</loc></url>
+<url><loc>https://sacerdotexx.github.io/guias/chispa-primeros-pasos.html</loc></url>
+<url><loc>https://sacerdotexx.github.io/guias/chispa-entrenar.html</loc></url>
+<url><loc>https://sacerdotexx.github.io/guias/idle-sin-castigo.html</loc></url>
+<url><loc>https://sacerdotexx.github.io/guias/como-se-hace.html</loc></url>
+<url><loc>https://sacerdotexx.github.io/acerca.html</loc></url>
+<url><loc>https://sacerdotexx.github.io/privacidad.html</loc></url>
 </urlset>
